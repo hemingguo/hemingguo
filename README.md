@@ -74,10 +74,6 @@ Welcome, and feel free to reach me by email at 'sosljsos@pm.me'.
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-399%20hrs%2024%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2023%20mins-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -119,48 +115,27 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    25 hrs 33 mins      █████████████████████░░░░   82.43 % 
-Markdown                 2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
-Python                   2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-C++                      59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
-CMake                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
+Other                    38 hrs 26 mins      █████████████████████████   99.64 % 
+C++                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 🔥 Editors: 
-Edge                     24 hrs 56 mins      ████████████████████░░░░░   80.44 % 
-VS Code                  5 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
-Codex Vscode             37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+Edge                     38 hrs 34 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-learn                    22 hrs 42 mins      ██████████████████░░░░░░░   73.21 % 
-VLA_KV                   2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-rea                      2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
-ren                      2 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-my-analyzer              41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Strata                   23 hrs 7 mins       ███████████████░░░░░░░░░░   59.96 % 
+SWB-RL                   15 hrs 25 mins      ██████████░░░░░░░░░░░░░░░   39.97 % 
+Copycopy                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+svb-auto                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+shadowverse-client       0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Windows                  31 hrs              █████████████████████████   100.00 % 
+Windows                  38 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 14 mins (16.91%)
-
-✍️ 11,970 lines written by AI, 144 lines written by hand (98.81% AI-written)
-
-🔤 3,650,858 Input Tokens, 489,650 Output Tokens
-
-💵 $76.29 Estimated AI Cost This Week
-
-🧠 13 AI Sessions, 81 AI Prompts
-
-GPT                      11,975 lines        █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 98.81% of written lines came from AI
-📝 Concise Prompter — average 107 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 1.4% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -176,7 +151,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/11/2026 07:14:05 UTC
+ Last Updated on 13/12/2026 08:17:51 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
