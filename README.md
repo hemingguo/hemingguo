@@ -78,7 +78,7 @@ Welcome, and feel free to reach me by email at 'sosljsos@pm.me'.
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2023%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-33-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -119,21 +119,21 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    38 hrs 26 mins      █████████████████████████   99.64 % 
-C++                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Other                    37 hrs 2 mins       █████████████████████████   99.07 % 
+C++                      20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 🔥 Editors: 
-Edge                     38 hrs 34 mins      █████████████████████████   100.00 % 
+Edge                     37 hrs 23 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Strata                   23 hrs 7 mins       ███████████████░░░░░░░░░░   59.96 % 
-SWB-RL                   15 hrs 25 mins      ██████████░░░░░░░░░░░░░░░   39.97 % 
+Strata                   17 hrs 52 mins      ████████████░░░░░░░░░░░░░   47.79 % 
+SWB-RL                   17 hrs 6 mins       ███████████░░░░░░░░░░░░░░   45.76 % 
+hemingguo                2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
 Copycopy                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 svb-auto                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-shadowverse-client       0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Windows                  38 hrs 34 mins      █████████████████████████   100.00 % 
+Windows                  37 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -155,7 +155,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 14:15:43 UTC
+ Last Updated on 14/12/2026 15:24:32 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
