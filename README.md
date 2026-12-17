@@ -119,21 +119,21 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    26 hrs 1 min        █████████████████████████   98.76 % 
-C++                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+Other                    23 hrs 3 mins       █████████████████████████   98.60 % 
+C++                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
 
 🔥 Editors: 
-Edge                     26 hrs 21 mins      █████████████████████████   100.00 % 
+Edge                     23 hrs 22 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-SWB-RL                   17 hrs 6 mins       ████████████████░░░░░░░░░   64.90 % 
-hemingguo                5 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
-Strata                   4 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+SWB-RL                   17 hrs 6 mins       ██████████████████░░░░░░░   73.18 % 
+hemingguo                5 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+Strata                   1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
 gpt-2                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 EdgeRazor-Huawei         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Windows                  26 hrs 21 mins      █████████████████████████   100.00 % 
+Windows                  23 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -155,7 +155,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 12:09:48 UTC
+ Last Updated on 17/12/2026 06:58:37 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
