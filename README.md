@@ -119,21 +119,20 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    23 hrs 3 mins       █████████████████████████   98.60 % 
-C++                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
+Other                    15 hrs 27 mins      █████████████████████████   98.64 % 
+C++                      12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
 
 🔥 Editors: 
-Edge                     23 hrs 22 mins      █████████████████████████   100.00 % 
+Edge                     15 hrs 40 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-SWB-RL                   17 hrs 6 mins       ██████████████████░░░░░░░   73.18 % 
-hemingguo                5 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
-Strata                   1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-gpt-2                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-EdgeRazor-Huawei         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+SWB-RL                   10 hrs 37 mins      █████████████████░░░░░░░░   67.75 % 
+hemingguo                5 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   32.22 % 
+gpt-2                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+EdgeRazor-Huawei         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Windows                  23 hrs 22 mins      █████████████████████████   100.00 % 
+Windows                  15 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -155,7 +154,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 06:58:37 UTC
+ Last Updated on 18/12/2026 06:21:48 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
