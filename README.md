@@ -78,7 +78,7 @@ Welcome, and feel free to reach me by email at 'sosljsos@pm.me'.
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2023%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-35-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-36-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -119,20 +119,20 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    11 hrs 3 mins       █████████████████████████   98.11 % 
-C++                      12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
+Other                    11 hrs 20 mins      █████████████████████████   98.07 % 
+C++                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-Edge                     11 hrs 16 mins      █████████████████████████   100.00 % 
+Edge                     11 hrs 34 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-SWB-RL                   6 hrs 13 mins       ██████████████░░░░░░░░░░░   55.18 % 
-hemingguo                5 hrs 3 mins        ███████████░░░░░░░░░░░░░░   44.78 % 
-gpt-2                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+hemingguo                8 hrs 28 mins       ██████████████████░░░░░░░   73.20 % 
+SWB-RL                   1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
+Kazumi                   1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
 EdgeRazor-Huawei         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Windows                  11 hrs 16 mins      █████████████████████████   100.00 % 
+Windows                  11 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -154,7 +154,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 06:00:02 UTC
+ Last Updated on 20/12/2026 05:58:23 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
