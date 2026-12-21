@@ -74,15 +74,15 @@ Welcome, and feel free to reach me by email at 'sosljsos@pm.me'.
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-400%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-400%20hrs%207%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2023%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-36-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-37-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 496.8 kB Used in GitHub's Storage 
+> 📦 496.9 kB Used in GitHub's Storage 
  > 
 > 🏆 5 Contributions in the Year 2026
  > 
@@ -119,20 +119,18 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    11 hrs 20 mins      █████████████████████████   98.07 % 
-C++                      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+Other                    10 hrs 30 mins      █████████████████████████   99.87 % 
+C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-Edge                     11 hrs 34 mins      █████████████████████████   100.00 % 
+Edge                     10 hrs 31 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-hemingguo                8 hrs 28 mins       ██████████████████░░░░░░░   73.20 % 
-SWB-RL                   1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-Kazumi                   1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
-EdgeRazor-Huawei         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+hemingguo                6 hrs 4 mins        ██████████████░░░░░░░░░░░   57.77 % 
+Kazumi                   4 hrs 26 mins       ███████████░░░░░░░░░░░░░░   42.23 % 
 
 💻 Operating System: 
-Windows                  11 hrs 34 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -154,7 +152,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 05:58:23 UTC
+ Last Updated on 21/12/2026 07:00:31 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
