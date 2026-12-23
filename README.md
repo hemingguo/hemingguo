@@ -119,18 +119,18 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    14 hrs 35 mins      █████████████████████████   99.91 % 
-C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Other                    19 hrs 14 mins      █████████████████████████   99.93 % 
+C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🔥 Editors: 
-Edge                     14 hrs 36 mins      █████████████████████████   100.00 % 
+Edge                     19 hrs 15 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Kazumi                   9 hrs 57 mins       █████████████████░░░░░░░░   68.16 % 
-hemingguo                4 hrs 39 mins       ████████░░░░░░░░░░░░░░░░░   31.84 % 
+Kazumi                   15 hrs 50 mins      █████████████████████░░░░   82.25 % 
+hemingguo                3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
 
 💻 Operating System: 
-Windows                  14 hrs 36 mins      █████████████████████████   100.00 % 
+Windows                  19 hrs 15 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -152,7 +152,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 07:24:29 UTC
+ Last Updated on 23/12/2026 06:58:12 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
