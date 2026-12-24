@@ -82,7 +82,7 @@ Welcome, and feel free to reach me by email at 'sosljsos@pm.me'.
 
 **🐱 My GitHub Data** 
 
-> 📦 496.9 kB Used in GitHub's Storage 
+> 📦 496.8 kB Used in GitHub's Storage 
  > 
 > 🏆 5 Contributions in the Year 2026
  > 
@@ -119,18 +119,18 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    19 hrs 14 mins      █████████████████████████   99.93 % 
-C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Other                    26 hrs 37 mins      █████████████████████████   99.95 % 
+C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-Edge                     19 hrs 15 mins      █████████████████████████   100.00 % 
+Edge                     26 hrs 38 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Kazumi                   15 hrs 50 mins      █████████████████████░░░░   82.25 % 
-hemingguo                3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
+Kazumi                   23 hrs 13 mins      ██████████████████████░░░   87.17 % 
+hemingguo                3 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
 
 💻 Operating System: 
-Windows                  19 hrs 15 mins      █████████████████████████   100.00 % 
+Windows                  26 hrs 38 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -152,7 +152,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 06:58:12 UTC
+ Last Updated on 24/12/2026 07:11:16 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
