@@ -78,7 +78,7 @@ Welcome, and feel free to reach me by email at 'sosljsos@pm.me'.
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-65%20hrs%2023%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-37-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -119,19 +119,20 @@ Sunday                   47 commits          ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    37 hrs 13 mins      █████████████████████████   99.99 % 
-C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Other                    40 hrs 4 mins       █████████████████████████   99.97 % 
+C++                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🔥 Editors: 
-Edge                     37 hrs 13 mins      █████████████████████████   100.00 % 
+Edge                     40 hrs 5 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Kazumi                   37 hrs 13 mins      █████████████████████████   99.99 % 
+Kazumi                   38 hrs 49 mins      ████████████████████████░   96.86 % 
+Endfield-3D-Map          1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
 ShadowVerseWB-auto       0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 BepInEx                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Windows                  37 hrs 13 mins      █████████████████████████   100.00 % 
+Windows                  40 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -153,7 +154,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 06:56:27 UTC
+ Last Updated on 28/12/2026 07:52:38 UTC
 <!--END_SECTION:waka-->
 <!---
 hemingguo/hemingguo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
